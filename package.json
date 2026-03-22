@@ -1,0 +1,16 @@
+{
+  "name": "deepseek-auth-ui",
+  "version": "1.0.0",
+  "description": "DeepSeek API 可视化管理网站",
+  "main": "_worker.js",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "keywords": ["deepseek", "api", "management", "cloudflare", "pages"],
+  "author": "太子听令",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+name = "deepseek-auth-ui"
+compatibility_date = "2024-03-21"
+
+[pages]
+pages_build_output_dir = "."
+
+[vars]
+API_URL = "https://deepseek-auth.chj755811565.workers.dev"
